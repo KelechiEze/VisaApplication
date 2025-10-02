@@ -1,0 +1,96 @@
+.sponsors-section {
+  padding: 3rem 1.5rem; /* reduced padding */
+  background: hsl(var(--background));
+  overflow: hidden;
+}
+
+.sponsors-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.sponsors-container h2 {
+  text-align: center;
+  font-size: 2rem; /* reduced from 2.5rem */
+  font-weight: 700;
+  color: hsl(var(--foreground));
+  margin-bottom: 2rem; /* reduced spacing */
+}
+
+.sponsors-track {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.sponsors-track::before,
+.sponsors-track::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  width: 80px; /* narrower fade overlay */
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.sponsors-track::before {
+  left: 0;
+  background: linear-gradient(to right, hsl(var(--background)), transparent);
+}
+
+.sponsors-track::after {
+  right: 0;
+  background: linear-gradient(to left, hsl(var(--background)), transparent);
+}
+
+.sponsors-slider {
+  display: flex;
+  gap: 2rem; /* reduced gap */
+  animation: scroll 25s linear infinite;
+  width: fit-content;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.sponsor-item {
+  flex-shrink: 0;
+  padding: 1.25rem 2rem; /* reduced from 2rem 3rem */
+  font-size: 1rem; /* reduced from 1.25rem */
+  font-weight: 600; /* slightly lighter */
+  color: white;
+  background: linear-gradient(135deg, hsl(262, 83%, 58%), hsl(221, 83%, 53%));
+  clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+  white-space: nowrap;
+  letter-spacing: 0.04em;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.2);
+  box-shadow: var(--shadow-primary);
+  transition: var(--transition-smooth);
+}
+
+.sponsor-item:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-glow);
+}
+
+@media (max-width: 800px) {
+  .sponsors-container h2 {
+    font-size: 1.5rem; /* reduced further */
+  }
+
+  .sponsor-item {
+    padding: 1rem 1.5rem;
+    font-size: 0.9rem;
+  }
+
+  .sponsors-slider {
+    gap: 1.25rem;
+  }
+}

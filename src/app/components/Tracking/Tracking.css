@@ -1,0 +1,216 @@
+.tracking-section {
+  padding: 6rem 2rem;
+  background: white;
+}
+
+.tracking-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.tracking-form {
+  margin: 3rem 0;
+}
+
+.search-wrapper {
+  display: flex;
+  gap: 1rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.tracking-input {
+  flex: 1;
+  padding: 1rem 1.25rem;
+  border: 2px solid hsl(214.3, 31.8%, 91.4%);
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.875rem; /* reduced from 1rem */
+  transition: var(--transition-smooth);
+  clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+}
+
+.tracking-input:focus {
+  outline: none;
+  border-color: hsl(262, 83%, 58%);
+  box-shadow: 0 0 0 3px hsla(262, 83%, 58%, 0.1);
+}
+
+.search-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem 1.5rem;
+  background: var(--gradient-primary);
+  color: white;
+  border: none;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.875rem; /* reduced from 1rem */
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+  white-space: nowrap;
+  clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+}
+
+.search-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-glow);
+}
+
+.search-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.spinner {
+  width: 18px;
+  height: 18px;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  border-top-color: white;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.status-container {
+  background: white;
+  padding: 2.5rem;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  animation: scaleIn 0.5s ease-out;
+  clip-path: polygon(20px 0, 100% 0, 100% calc(100% - 20px), calc(100% - 20px) 100%, 0 100%, 0 20px);
+}
+
+.status-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid hsl(214.3, 31.8%, 91.4%);
+}
+
+.status-alert-icon {
+  color: hsl(262, 83%, 58%);
+}
+
+.status-header h3 {
+  font-size: 1.375rem; /* reduced from 1.75rem */
+  color: hsl(224, 64%, 33%);
+  margin: 0;
+}
+
+.status-tracker {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+.status-step {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.step-indicator {
+  width: 60px; /* smaller */
+  height: 60px; /* smaller */
+  background: hsl(214.3, 31.8%, 91.4%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: hsl(215.4, 16.3%, 46.9%);
+  margin-bottom: 0.75rem;
+  transition: var(--transition-smooth);
+  clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+  font-size: 0.875rem; /* added for smaller text inside */
+}
+
+.step-indicator.complete {
+  background: var(--gradient-primary);
+  color: white;
+}
+
+.step-indicator.current {
+  background: var(--gradient-primary);
+  color: white;
+  animation: glow 2s infinite;
+}
+
+.step-label {
+  font-weight: 600;
+  color: hsl(224, 64%, 33%);
+  text-align: center;
+  font-size: 0.875rem; /* smaller labels */
+}
+
+.step-line {
+  position: absolute;
+  top: 30px;
+  left: 50%;
+  width: 100%;
+  height: 3px;
+  background: hsl(214.3, 31.8%, 91.4%);
+  z-index: -1;
+}
+
+.step-line.complete {
+  background: var(--gradient-primary);
+}
+
+.status-info {
+  background: var(--gradient-card);
+  padding: 1.5rem;
+  clip-path: polygon(15px 0, 100% 0, 100% calc(100% - 15px), calc(100% - 15px) 100%, 0 100%, 0 15px);
+}
+
+.status-info p {
+  margin-bottom: 0.5rem;
+  color: hsl(224, 64%, 33%);
+  font-size: 0.95rem; /* reduced from 1.125rem */
+}
+
+.status-info p:last-child {
+  margin-bottom: 0;
+}
+
+.status-info strong {
+  color: hsl(262, 83%, 58%);
+  font-weight: 600;
+}
+
+@media (max-width: 800px) {
+  .tracking-section {
+    padding: 4rem 1.5rem;
+  }
+
+  .search-wrapper {
+    flex-direction: column;
+  }
+
+  .status-container {
+    padding: 2rem 1.25rem;
+  }
+
+  .status-tracker {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .step-line {
+    display: none;
+  }
+
+  .status-info {
+    padding: 1.25rem;
+  }
+
+  .status-info p {
+    font-size: 0.875rem; /* slightly smaller for mobile */
+  }
+}

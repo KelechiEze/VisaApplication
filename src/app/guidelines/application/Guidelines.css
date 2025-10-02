@@ -1,0 +1,496 @@
+.guidelines-page {
+  width: 100%;
+}
+
+.guidelines-hero {
+  min-height: 40vh;
+  background: linear-gradient(135deg, hsl(224, 64%, 33%), hsl(262, 52%, 47%));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.guidelines-hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: white;
+  max-width: 800px;
+  padding: 2rem;
+}
+
+.guidelines-hero-content h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.guidelines-hero-content p {
+  font-size: 1.25rem;
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.guidelines-content {
+  padding: 4rem 2rem;
+  background: hsl(var(--background));
+}
+
+.guidelines-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Timeline Styles */
+.timeline {
+  position: relative;
+  padding: 2rem 0;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 30px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(180deg, hsl(262, 83%, 58%), hsl(221, 83%, 53%));
+}
+
+.timeline-item {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+.timeline-marker {
+  flex-shrink: 0;
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, hsl(262, 83%, 58%), hsl(221, 83%, 53%));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
+  color: white;
+  z-index: 1;
+}
+
+.timeline-marker svg {
+  width: 30px;
+  height: 30px;
+}
+
+.timeline-content {
+  flex: 1;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, hsla(224, 64%, 33%, 0.05), hsla(262, 52%, 47%, 0.05));
+  clip-path: polygon(12px 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%, 0 12px);
+}
+
+.timeline-content h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: hsl(var(--foreground));
+  margin-bottom: 0.75rem;
+}
+
+.timeline-content p {
+  color: hsl(var(--muted-foreground));
+  line-height: 1.6;
+}
+
+/* Document Categories */
+.document-categories {
+  display: grid;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.document-category {
+  background: linear-gradient(135deg, hsla(224, 64%, 33%, 0.05), hsla(262, 52%, 47%, 0.05));
+  padding: 2rem;
+  clip-path: polygon(15px 0, 100% 0, 100% calc(100% - 15px), calc(100% - 15px) 100%, 0 100%, 0 15px);
+}
+
+.category-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.category-icon {
+  width: 40px;
+  height: 40px;
+  color: hsl(262, 83%, 58%);
+}
+
+.category-header h3 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: hsl(var(--foreground));
+}
+
+.document-category ul {
+  list-style: none;
+  padding: 0;
+}
+
+.document-category li {
+  padding: 0.75rem 0 0.75rem 2rem;
+  position: relative;
+  color: hsl(var(--muted-foreground));
+  line-height: 1.6;
+}
+
+.document-category li::before {
+  content: '•';
+  position: absolute;
+  left: 0.5rem;
+  color: hsl(262, 83%, 58%);
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+/* Document Tips */
+.document-tips {
+  margin-bottom: 3rem;
+}
+
+.document-tips h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: hsl(var(--foreground));
+  margin-bottom: 2rem;
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.tip-card {
+  background: linear-gradient(135deg, hsl(262, 83%, 58%), hsl(221, 83%, 53%));
+  padding: 2rem;
+  color: white;
+  clip-path: polygon(12px 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%, 0 12px);
+}
+
+.tip-card h4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+.tip-card p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.95);
+}
+
+/* Fees Table */
+.fees-table {
+  margin-bottom: 3rem;
+  overflow-x: auto;
+}
+
+.fees-table h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: hsl(var(--foreground));
+  margin-bottom: 1.5rem;
+}
+
+.fees-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.fees-table thead {
+  background: linear-gradient(135deg, hsl(262, 83%, 58%), hsl(221, 83%, 53%));
+  color: white;
+}
+
+.fees-table th,
+.fees-table td {
+  padding: 1.25rem;
+  text-align: left;
+}
+
+.fees-table th {
+  font-weight: 600;
+}
+
+.fees-table tbody tr {
+  background: linear-gradient(135deg, hsla(224, 64%, 33%, 0.05), hsla(262, 52%, 47%, 0.05));
+  border-bottom: 2px solid hsl(var(--background));
+}
+
+.fees-table tbody tr:hover {
+  background: linear-gradient(135deg, hsla(224, 64%, 33%, 0.1), hsla(262, 52%, 47%, 0.1));
+}
+
+/* Payment Methods */
+.payment-methods {
+  margin-bottom: 3rem;
+}
+
+.payment-methods h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: hsl(var(--foreground));
+  margin-bottom: 2rem;
+}
+
+.payment-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.payment-card {
+  background: linear-gradient(135deg, hsla(224, 64%, 33%, 0.05), hsla(262, 52%, 47%, 0.05));
+  padding: 2rem;
+  text-align: center;
+  clip-path: polygon(15px 0, 100% 0, 100% calc(100% - 15px), calc(100% - 15px) 100%, 0 100%, 0 15px);
+  transition: var(--transition-smooth);
+}
+
+.payment-card:hover {
+  background: linear-gradient(135deg, hsl(262, 83%, 58%), hsl(221, 83%, 53%));
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-glow);
+}
+
+.payment-card:hover .payment-icon,
+.payment-card:hover h3,
+.payment-card:hover p,
+.payment-card:hover .processing-time {
+  color: white;
+}
+
+.payment-icon {
+  width: 60px;
+  height: 60px;
+  color: hsl(262, 83%, 58%);
+  margin: 0 auto 1rem;
+  transition: var(--transition-smooth);
+}
+
+.payment-card h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: hsl(var(--foreground));
+  margin-bottom: 0.75rem;
+  transition: var(--transition-smooth);
+}
+
+.payment-card p {
+  color: hsl(var(--muted-foreground));
+  margin-bottom: 1rem;
+  transition: var(--transition-smooth);
+}
+
+.processing-time {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: rgba(255, 255, 255, 0.1);
+  font-size: 0.875rem;
+  font-weight: 500;
+  clip-path: polygon(6px 0, 100% 0, 100% calc(100% - 6px), calc(100% - 6px) 100%, 0 100%, 0 6px);
+  transition: var(--transition-smooth);
+}
+
+/* Fee Notes and Processing Factors */
+.fee-notes,
+.processing-factors,
+.processing-tips {
+  margin-bottom: 3rem;
+}
+
+.fee-notes h2,
+.processing-factors h2,
+.processing-tips h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: hsl(var(--foreground));
+  margin-bottom: 1.5rem;
+}
+
+.notes-list,
+.factors-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.note-item,
+.factor-card {
+  background: linear-gradient(135deg, hsla(224, 64%, 33%, 0.05), hsla(262, 52%, 47%, 0.05));
+  padding: 1.5rem;
+  clip-path: polygon(12px 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%, 0 12px);
+}
+
+.note-item h4,
+.factor-card h4 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: hsl(var(--foreground));
+  margin-bottom: 0.5rem;
+}
+
+.note-item p,
+.factor-card p {
+  color: hsl(var(--muted-foreground));
+  line-height: 1.6;
+}
+
+/* Processing Options */
+.processing-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.processing-card {
+  background: linear-gradient(135deg, hsla(224, 64%, 33%, 0.05), hsla(262, 52%, 47%, 0.05));
+  padding: 2rem;
+  clip-path: polygon(15px 0, 100% 0, 100% calc(100% - 15px), calc(100% - 15px) 100%, 0 100%, 0 15px);
+  transition: var(--transition-smooth);
+}
+
+.processing-card.featured {
+  background: linear-gradient(135deg, hsl(262, 83%, 58%), hsl(221, 83%, 53%));
+  transform: scale(1.05);
+  box-shadow: var(--shadow-glow);
+}
+
+.processing-card.featured .processing-icon,
+.processing-card.featured h3,
+.processing-card.featured .visa-type,
+.processing-card.featured .duration,
+.processing-card.featured .processing-note {
+  color: white;
+}
+
+.processing-icon {
+  width: 60px;
+  height: 60px;
+  color: hsl(262, 83%, 58%);
+  margin: 0 auto 1.5rem;
+  display: block;
+}
+
+.processing-card h3 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: hsl(var(--foreground));
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.processing-details {
+  margin-bottom: 1.5rem;
+}
+
+.detail-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.visa-type {
+  font-weight: 500;
+  color: hsl(var(--foreground));
+}
+
+.duration {
+  font-weight: 600;
+  color: hsl(262, 83%, 58%);
+}
+
+.processing-note {
+  text-align: center;
+  font-weight: 600;
+  color: hsl(var(--muted-foreground));
+  font-size: 0.95rem;
+}
+
+.processing-tips ul {
+  list-style: none;
+  padding: 0;
+}
+
+.processing-tips li {
+  padding: 1rem 1rem 1rem 3rem;
+  margin-bottom: 0.75rem;
+  background: linear-gradient(135deg, hsla(224, 64%, 33%, 0.05), hsla(262, 52%, 47%, 0.05));
+  position: relative;
+  clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+  color: hsl(var(--muted-foreground));
+  line-height: 1.6;
+}
+
+.processing-tips li::before {
+  content: '→';
+  position: absolute;
+  left: 1rem;
+  color: hsl(262, 83%, 58%);
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+
+/* CTA */
+.guidelines-cta {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.apply-button {
+  display: inline-block;
+  background: linear-gradient(135deg, hsl(262, 83%, 58%), hsl(221, 83%, 53%));
+  color: white;
+  padding: 1.25rem 3rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: var(--transition-smooth);
+  box-shadow: var(--shadow-primary);
+  clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+}
+
+.apply-button:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: var(--shadow-glow);
+}
+
+@media (max-width: 800px) {
+  .timeline::before {
+    left: 20px;
+  }
+
+  .timeline-marker {
+    width: 40px;
+    height: 40px;
+  }
+
+  .timeline-marker svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .processing-card.featured {
+    transform: scale(1);
+  }
+
+  .processing-options {
+    grid-template-columns: 1fr;
+  }
+}

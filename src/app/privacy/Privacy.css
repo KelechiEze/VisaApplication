@@ -1,0 +1,102 @@
+.privacy-page {
+  width: 100%;
+}
+
+.privacy-hero {
+  min-height: 40vh;
+  background: linear-gradient(135deg, hsl(224, 64%, 33%), hsl(262, 52%, 47%));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.privacy-hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: white;
+  max-width: 800px;
+  padding: 2rem;
+}
+
+.privacy-hero-content h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.privacy-hero-content p {
+  font-size: 1.25rem;
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.privacy-content {
+  padding: 4rem 2rem;
+  background: hsl(var(--background));
+  min-height: 60vh;
+}
+
+.privacy-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.privacy-section {
+  margin-bottom: 3rem;
+  padding: 2rem;
+  background: linear-gradient(135deg, hsla(224, 64%, 33%, 0.03), hsla(262, 52%, 47%, 0.03));
+  clip-path: polygon(15px 0, 100% 0, 100% calc(100% - 15px), calc(100% - 15px) 100%, 0 100%, 0 15px);
+  transition: var(--transition-smooth);
+}
+
+.privacy-section:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-primary);
+}
+
+.privacy-section h2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: hsl(var(--foreground));
+  margin-bottom: 1rem;
+  background: linear-gradient(135deg, hsl(262, 83%, 58%), hsl(221, 83%, 53%));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.privacy-section p {
+  font-size: 1.125rem;
+  color: hsl(var(--muted-foreground));
+  line-height: 1.8;
+}
+
+.privacy-updated {
+  text-align: center;
+  padding: 2rem;
+  margin-top: 2rem;
+  border-top: 2px solid hsla(262, 52%, 47%, 0.2);
+}
+
+.privacy-updated p {
+  font-size: 1rem;
+  color: hsl(var(--muted-foreground));
+  font-style: italic;
+}
+
+@media (max-width: 800px) {
+  .privacy-hero-content h1 {
+    font-size: 2.5rem;
+  }
+
+  .privacy-section {
+    padding: 1.5rem;
+  }
+
+  .privacy-section h2 {
+    font-size: 1.5rem;
+  }
+}
